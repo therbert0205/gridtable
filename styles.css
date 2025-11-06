@@ -1,0 +1,55 @@
+/* CSS Document for Grid Demonstration */
+
+*{
+	padding: 0;
+	margin: 0;
+	border: 0;
+}
+
+.item1{grid-area: header;}
+.item2{grid-area: menu;}
+.item3{grid-area: main;}
+.item4{grid-area: footer;}
+
+.grid-container{
+	display: grid;
+	grid-template-areas:
+	'header header header header header header'
+	'menu menu main main main main'
+	'footer footer footer footer footer footer';
+	gap: 5px;
+	background-color: #111111;
+	padding: 10px;
+}
+.item1{height: 20vh;
+	background-color: #FD151B;
+	
+}
+h1{color: #ffffff;
+	font-size: 125px;
+	padding: 20px;
+}
+
+.item2{height: 90vh;
+
+}
+h2{padding: 7px;
+	font-size: 50px;
+}
+
+li{color: #0075F2;}
+
+.item4{height: 8vh;
+	color: #ffffff;
+}
+
+.grid-container > div {
+	padding: 8px;	
+}
+
+.item2, .item3 {background-color: #ffffff;
+	font-size: 20px;
+}
+.item1, .item2, .item3, .item4{text-align: center;
+	font-family: open sans, arial, sans-serif;
+}
